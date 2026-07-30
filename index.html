@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coyote Multiespacio</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+<header>
+
+    <div class="contenedor">
+
+        <h1 class="logo">
+            Coyote Multiespacio
+        </h1>
+
+        <button class="menu-toggle" id="menuToggle">
+
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+
+                <path d="M4 6H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 18H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+            </svg>
+
+        </button>
+
+        <nav id="menu">
+
+            <ul>
+                <li><a class="activo" href="#">HOME</a></li>
+                <li><a href="#informacion">INFORMACIÓN</a></li>
+                <li><a href="#ubicacion">UBICACIÓN</a></li>
+                <li><a href="html/galeria.html">GALERÍA DE FOTOS</a></li>
+                <li><a href="#contacto">CONTACTO</a></li>
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<section class="banner">
+
+    <div class="texto-banner">
+
+        <h2>Coyote</h2>
+
+        <p>
+            EN UN MUNDO DE MULTIESPACIOS, ASEGURATE<br>
+            DE QUE TU EVENTO SEA ÚNICO
+        </p>
+
+    </div>
+
+</section>
+
+<section id="informacion" class="informacion">
+
+    <h2 class="sr-only">Información</h2>
+
+    <article>
+
+        <h3>Sector pelotero</h3>
+
+        <p>
+            Inflable, metegol, videojuegos<br>
+            y mucho más.
+        </p>
+
+    </article>
+
+    <article>
+
+        <h3>Sector eventos</h3>
+
+        <p>
+            Amplio espacio para compartir
+            entre adultos.
+        </p>
+
+    </article>
+
+</section>
+
+<section class="capacidad">
+
+    <h3>
+        CAPACIDAD MÁXIMA 120 PERSONAS
+    </h3>
+
+</section>
+
+<section class="servicios">
+
+    <h2 class="sr-only">Servicios</h2>
+
+    <div class="botones">
+
+        <button onclick="mostrar('instalaciones')">INSTALACIONES</button>
+
+<button onclick="mostrar('adicionales')">ADICIONALES</button>
+
+<button onclick="mostrar('catering')">CATERING</button>
+
+<button onclick="mostrar('servicios')">SERVICIOS</button>
+    </div>
+
+    <div class="contenedor-tarjetas">
+
+    <article id="instalaciones" class="tarjeta-info">
+
+        <h3>INSTALACIONES</h3>
+
+        <ul>
+            <li>Amplio espacio para adultos</li>
+            <li>Canchita de fútbol</li>
+            <li>Metegol</li>
+            <li>Videojuegos</li>
+            <li>Pista de baile</li>
+            <li>Pelotero</li>
+            <li>Patio</li>
+            <li>Sector mesas</li>
+        </ul>
+
+    </article>
+
+    <article id="adicionales" class="tarjeta-info">
+
+        <h3>ADICIONALES</h3>
+
+        <ul>
+            <li>Camarera</li>
+            <li>Animación</li>
+            <li>Maquillaje artístico</li>
+            <li>Manteles</li>
+            <li>Parrillero</li>
+            <li>Decoración</li>
+        </ul>
+
+    </article>
+
+    <article id="catering" class="tarjeta-info">
+
+        <h3>CATERING</h3>
+
+        <ul>
+            <li>Pizza Party</li>
+            <li>Pernil de cerdo</li>
+            <li>Menú infantil</li>
+            <li>Bebidas</li>
+            <li>Mesa dulce</li>
+        </ul>
+
+    </article>
+
+    <article id="servicios" class="tarjeta-info">
+
+        <h3>SERVICIOS</h3>
+
+        <ul>
+            <li>Coordinadoras</li>
+            <li>Invitaciones virtuales</li>
+            <li>Encargado de cocina</li>
+            <li>Recepción</li>
+            <li>Asistencia permanente</li>
+        </ul>
+
+    </article>
+
+</div>
+
+        
+
+
+</section>
+
+<section id="ubicacion" class="ubicacion">
+
+    <h2 class="sr-only">Ubicación</h2>
+
+    <a
+        href="https://www.google.com/maps/search/?api=1&query=Uriarte+499+Remedios+de+Escalada+Buenos+Aires"
+        target="_blank"
+    >
+
+        <img
+            src="imagenes/mapa.jpg"
+            alt="Mapa de ubicación"
+        >
+
+    </a>
+
+    <p>
+        Uriarte 499, Remedios de Escalada, Buenos Aires
+    </p>
+
+</section>
+
+</main>
+
+<footer id="contacto">
+
+    <div class="footer-info">
+
+        <div>
+
+            <h3>Teléfono</h3>
+
+            <p>
+    <a href="tel:+541133500402">
+        11 3350 0402
+    </a>
+</p>
+
+        </div>
+
+        <div>
+
+            <h3>Redes</h3>
+
+            <p>
+
+<a
+href="https://www.instagram.com/coyotemultiespacio"
+target="_blank">
+
+@coyotemultiespacio
+
+</a>
+
+</p>
+
+        </div>
+
+        <div>
+
+            <h3>WhatsApp</h3>
+
+            <p>
+
+<a
+href="https://wa.me/5491150518679"
+target="_blank">
+
+11 5051 8679
+
+</a>
+
+</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-final">
+
+        De lunes a viernes de 17:00 a 20:00 hs.
+
+    </div>
+
+</footer>
+
+<script>
+
+function mostrar(id){
+
+    const tarjetaSeleccionada =
+    document.getElementById(id);
+
+    const estaAbierta =
+    tarjetaSeleccionada.classList.contains('activa');
+
+    const tarjetas =
+    document.querySelectorAll('.tarjeta-info');
+
+    tarjetas.forEach(function(t){
+
+        t.classList.remove('activa');
+
+    });
+
+    if(!estaAbierta){
+
+        tarjetaSeleccionada.classList.add('activa');
+
+    }
+
+}
+
+document.addEventListener('click', function(e){
+
+    const esBoton =
+    e.target.closest('.botones');
+
+    const esTarjeta =
+    e.target.closest('.tarjeta-info');
+
+    if(!esBoton && !esTarjeta){
+
+        document
+        .querySelectorAll('.tarjeta-info')
+        .forEach(function(t){
+
+            t.classList.remove('activa');
+
+        });
+
+    }
+
+});
+
+const menuToggle =
+document.getElementById("menuToggle");
+
+const menu =
+document.getElementById("menu");
+
+menuToggle.addEventListener("click", function(){
+
+    menu.classList.toggle("activo");
+
+});
+document.addEventListener("click", function(e){
+
+    const dentroMenu =
+    menu.contains(e.target);
+
+    const dentroBoton =
+    menuToggle.contains(e.target);
+
+    if(!dentroMenu && !dentroBoton){
+
+        menu.classList.remove("activo");
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

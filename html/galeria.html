@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería | Coyote Multiespacio</title>
+
+    <link rel="stylesheet" href="../css/estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+
+    <div class="contenedor">
+
+
+        <h1 class="logo">
+            Coyote Multiespacio
+        </h1>
+
+
+
+        <button class="menu-toggle" id="menuToggle">
+
+
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+
+
+                <path d="M4 6H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+                <path d="M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+                <path d="M4 18H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+
+            </svg>
+
+
+        </button>
+
+
+
+  <nav id="menu">
+
+    <ul>
+
+        <li>
+            <a href="../index.html">
+                HOME
+            </a>
+        </li>
+
+        <li>
+            <a href="../index.html#informacion">
+                INFORMACIÓN
+            </a>
+        </li>
+
+        <li>
+            <a href="../index.html#ubicacion">
+                UBICACIÓN
+            </a>
+        </li>
+
+        <li>
+            <a class="activo" href="galeria.html">
+                GALERÍA DE FOTOS
+            </a>
+        </li>
+
+        <li>
+            <a href="../index.html#contacto">
+                CONTACTO
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+    </div>
+
+
+</header>
+
+
+
+
+<main>
+
+
+
+<section class="galeria">
+    
+
+
+    <h2>
+        Galería de fotos
+    </h2>
+
+
+
+
+    <div class="masonry">
+
+    <a href="#foto1">
+        <img src="../imagenes/galeria/foto1.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto2">
+        <img src="../imagenes/galeria/foto2.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto3">
+        <img src="../imagenes/galeria/foto3.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto4">
+        <img src="../imagenes/galeria/foto4.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto5">
+        <img src="../imagenes/galeria/foto5.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto6">
+        <img src="../imagenes/galeria/foto6.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto7">
+        <img src="../imagenes/galeria/foto7.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto8">
+        <img src="../imagenes/galeria/foto8.jpg" alt="Coyote Multiespacio">
+    </a>
+
+    <a href="#foto9">
+        <img src="../imagenes/galeria/foto9.jpg" alt="Coyote Multiespacio">
+    </a>
+
+</div>
+
+
+
+</section>
+
+
+<div id="foto1" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto1.jpg" alt="Coyote Multiespacio - foto 1">
+</div>
+
+<div id="foto2" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto2.jpg" alt="Coyote Multiespacio - foto 2">
+</div>
+
+<div id="foto3" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto3.jpg" alt="Coyote Multiespacio - foto 3">
+</div>
+
+<div id="foto4" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto4.jpg" alt="Coyote Multiespacio - foto 4">
+</div>
+
+<div id="foto5" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto5.jpg" alt="Coyote Multiespacio - foto 5">
+</div>
+
+<div id="foto6" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto6.jpg" alt="Coyote Multiespacio - foto 6">
+</div>
+
+<div id="foto7" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto7.jpg" alt="Coyote Multiespacio - foto 7">
+</div>
+
+<div id="foto8" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto8.jpg" alt="Coyote Multiespacio - foto 8">
+</div>
+
+<div id="foto9" class="visor">
+    <a href="#" class="cerrar">×</a>
+    <img src="../imagenes/galeria/foto9.jpg" alt="Coyote Multiespacio - foto 9">
+</div>
+
+
+
+</main>
+
+
+
+
+
+<script>
+
+
+const menuToggle =
+document.getElementById("menuToggle");
+
+
+const menu =
+document.getElementById("menu");
+
+
+
+menuToggle.addEventListener("click", function(){
+
+
+    menu.classList.toggle("activo");
+
+
+});
+document.addEventListener("click", function(e){
+
+    const dentroMenu =
+    menu.contains(e.target);
+
+    const dentroBoton =
+    menuToggle.contains(e.target);
+
+    if(!dentroMenu && !dentroBoton){
+
+        menu.classList.remove("activo");
+
+    }
+
+});
+
+
+
+</script>
+
+<footer id="contacto">
+
+    <div class="footer-info">
+
+        <div>
+
+            <h3>Teléfono</h3>
+
+            <p>
+    <a href="tel:+541133500402">
+        11 3350 0402
+    </a>
+</p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Redes</h3>
+
+            <p>
+                <a href="https://www.instagram.com/coyotemultiespacio" target="_blank">
+                    @coyotemultiespacio
+                </a>
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>WhatsApp</h3>
+
+            <p>
+                <a href="https://wa.me/5491150518679" target="_blank">
+                    11 5051 8679
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        De lunes a viernes de 17:00 a 20:00 hs.
+
+    </div>
+
+</footer>
+
+</body>
+
+
+</html>
